@@ -1,0 +1,231 @@
+.resource-details {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 2px solid #e5e7eb;
+}
+
+.details-section {
+  margin-bottom: 24px;
+}
+
+.details-section:last-child {
+  margin-bottom: 0;
+}
+
+.section-title {
+  margin: 0 0 12px 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* Hours of Operation */
+.hours-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hours-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 12px;
+  background: #f9fafb;
+  border-radius: 6px;
+  font-size: 0.875rem;
+}
+
+.day-label {
+  font-weight: 500;
+  color: #374151;
+}
+
+.hours-value {
+  color: #6b7280;
+}
+
+/* Services */
+.services-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.services-list li {
+  padding: 8px 12px;
+  background: #f0fdf4;
+  border-left: 3px solid #22c55e;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  color: #166534;
+}
+
+/* Eligibility */
+.no-restrictions {
+  padding: 12px;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 6px;
+  color: #166534;
+  font-size: 0.875rem;
+  margin: 0;
+}
+
+.eligibility-subsection {
+  margin-bottom: 12px;
+}
+
+.eligibility-subsection:last-child {
+  margin-bottom: 0;
+}
+
+.eligibility-subsection h5 {
+  margin: 0 0 8px 0;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.eligibility-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.eligibility-list li {
+  padding: 8px 12px;
+  background: #fef3c7;
+  border-left: 3px solid #f59e0b;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  color: #92400e;
+}
+
+/* Languages */
+.languages-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.language-tag {
+  padding: 6px 12px;
+  background: #ede9fe;
+  color: #6b21a8;
+  border-radius: 16px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+/* Appointment Notice */
+.appointment-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+}
+
+.appointment-notice .icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  stroke: #dc2626;
+  stroke-width: 2;
+  margin-top: 2px;
+}
+
+.appointment-notice p {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #991b1b;
+}
+
+.appointment-notice strong {
+  font-weight: 600;
+}
+
+/* Contact Details */
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.contact-item .icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  stroke: #6b7280;
+  stroke-width: 2;
+}
+
+.contact-item a {
+  color: #2563eb;
+  text-decoration: none;
+  font-size: 0.9375rem;
+  transition: color 0.2s ease;
+}
+
+.contact-item a:hover {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+
+/* Map Integration */
+.map-container {
+  position: relative;
+  width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #f3f4f6;
+}
+
+.map-container iframe {
+  display: block;
+  width: 100%;
+  height: 300px;
+  border: none;
+}
+
+.map-fallback {
+  padding: 12px;
+  margin: 0;
+  font-size: 0.875rem;
+  color: #6b7280;
+  background: #f9fafb;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* Responsive design */
+@media (max-width: 640px) {
+  .resource-details {
+    padding-top: 16px;
+  }
+
+  .details-section {
+    margin-bottom: 20px;
+  }
+
+  .hours-row {
+    font-size: 0.8125rem;
+  }
+
+  .map-container iframe {
+    height: 250px;
+  }
+}
